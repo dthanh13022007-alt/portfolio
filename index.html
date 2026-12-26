@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Đức Thành | Portfolio Backend Developer</title>
+    <meta name="description" content="Portfolio cá nhân của Trần Đức Thành, sinh viên CNTT năm 2, định hướng Backend Developer.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#trang-chu">Đức Thành</a>
+        <nav>
+            <a href="#trang-chu">Trang chủ</a>
+            <a href="#gioi-thieu">Giới thiệu</a>
+            <a href="#ky-nang">Kỹ năng</a>
+            <a href="#du-an">Dự án</a>
+            <a href="#lien-he">Liên hệ</a>
+        </nav>
+        <button id="nut-theme">Sáng/Tối</button>
+        <a class="btn" href="assets/cv-tran-duc-thanh.pdf" download>Tải CV</a>
+        <button id="nut-menu">Menu</button>
+    </header>
+
+    <main>
+
+        <section id="trang-chu">
+            <div>
+                <h1>Trần Đức Thành</h1>
+                <p><strong>Sinh viên CNTT — Định hướng Backend Developer</strong></p>
+                <p>Mình là sinh viên năm hai ngành Công nghệ thông tin tại Đại học Sư phạm Kỹ thuật Đà Nẵng. Mình đang học lập trình C, Java, cơ sở dữ liệu và thiết kế web, với định hướng trở thành Backend Developer.</p>
+                <p>
+                    <a class="btn" href="#du-an">Xem dự án</a>
+                    <a class="btn" href="#lien-he">Liên hệ</a>
+                </p>
+            </div>
+            <img src="assets/avatar.jpg" alt="Ảnh đại diện minh họa của Trần Đức Thành" width="240" height="240">
+        </section>
+
+        <section id="gioi-thieu">
+            <h2>Giới thiệu</h2>
+            <p>Xin chào, mình là Trần Đức Thành, hiện là sinh viên năm 2 ngành Công nghệ thông tin tại Đại học Sư phạm Kỹ thuật Đà Nẵng. Mình định hướng trở thành lập trình viên Backend, vì vậy mình chú trọng xây dựng nền tảng về lập trình, cấu trúc dữ liệu và giải thuật, cũng như cơ sở dữ liệu. Trong quá trình học, mình đã làm quen với ngôn ngữ C, Java, SQL Server và thiết kế web. Bên cạnh kiến thức trên lớp, mình quan tâm đến việc học phát triển web để có thể nhận các dự án freelance. Mục tiêu trước mắt của mình là nắm vững kiến thức chuyên môn, thực hành nhiều hơn qua các bài tập và dự án, từ đó tích lũy kinh nghiệm cho công việc sau này.</p>
+            <p><strong>Học vấn:</strong> Công nghệ thông tin, Đại học Sư phạm Kỹ thuật Đà Nẵng (2025 – 2030).</p>
+            <p><strong>Điểm mạnh:</strong></p>
+            <ul>
+                <li>Học hỏi chăm chỉ: luôn học thêm sau giờ lên lớp.</li>
+                <li>Cẩn thận: sửa lỗi đến khi chương trình chạy đúng.</li>
+            </ul>
+            <p><strong>Mục tiêu ngắn hạn:</strong> nắm vững kiến thức chuyên môn và đưa các bài tập, dự án lên GitHub.</p>
+            <p><a href="assets/cv-tran-duc-thanh.pdf" download>Tải CV (PDF)</a></p>
+        </section>
+
+        <section id="ky-nang">
+            <h2>Kỹ năng</h2>
+            <p>Mức độ (%) do mình tự đánh giá.</p>
+            <div id="ds-ky-nang">
+                <div>
+                    <h3>Chuyên môn</h3>
+                    <p>HTML: 60% <progress max="100" value="60"></progress></p>
+                    <p>CSS: 55% <progress max="100" value="55"></progress></p>
+                    <p>JavaScript: 50% <progress max="100" value="50"></progress></p>
+                    <p>Ngôn ngữ C: 60% <progress max="100" value="60"></progress></p>
+                    <p>Java (OOP): 50% <progress max="100" value="50"></progress></p>
+                    <p>SQL Server: 50% <progress max="100" value="50"></progress></p>
+                    <p>Git: 40% <progress max="100" value="40"></progress></p>
+                </div>
+                <div>
+                    <h3>Bổ trợ</h3>
+                    <p><strong>Làm việc nhóm:</strong> từng làm bài nhóm ở các môn học.</p>
+                    <p><strong>Quản lý thời gian:</strong> lên lịch ôn thi theo tuần.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="du-an">
+            <h2>Dự án</h2>
+            <p>
+                <button class="on" data-nhom="all">Tất cả</button>
+                <button data-nhom="bai-tap">Bài tập học phần</button>
+                <button data-nhom="ung-dung">Ứng dụng</button>
+                <button data-nhom="website">Website</button>
+            </p>
+            <div id="ds-du-an">
+                <article data-nhom="bai-tap">
+                    <img src="assets/du-an-1.svg" alt="Hình minh họa dự án quản lý sách thư viện" width="400" height="200">
+                    <h3>Quản lý sách thư viện (Java)</h3>
+                    <p>Bài thực hành môn Lập trình hướng đối tượng: chương trình console quản lý sách, mở rộng dần qua các tuần.</p>
+                    <p>Công nghệ: Java</p>
+                    <p>Vai trò: làm cá nhân, bài tập học phần</p>
+                    <p><button data-id="1">Xem chi tiết</button> <a href="https://github.com/dthanh13022007-alt/Quanlysachthuvien" target="_blank">Mã nguồn</a></p>
+                </article>
+                <article data-nhom="ung-dung">
+                    <img src="assets/du-an-2.svg" alt="Hình minh họa ứng dụng MyMeal" width="400" height="200">
+                    <h3>MyMeal: quản lý ăn uống và đi chợ</h3>
+                    <p>Ứng dụng web chạy offline: lên thực đơn 7 ngày, lập danh sách đi chợ, theo dõi chi tiêu ăn uống (bản thử nghiệm).</p>
+                    <p>Công nghệ: TypeScript, React, Vite, Tailwind CSS, IndexedDB</p>
+                    <p>Vai trò: làm cá nhân, có dùng AI hỗ trợ viết code</p>
+                    <p><button data-id="2">Xem chi tiết</button> <a href="https://github.com/dthanh13022007-alt/AppDev" target="_blank">Mã nguồn</a></p>
+                </article>
+                <article data-nhom="website">
+                    <img src="assets/du-an-3.svg" alt="Hình minh họa website portfolio cá nhân" width="400" height="200">
+                    <h3>Website Portfolio cá nhân</h3>
+                    <p>Trang portfolio một trang viết bằng HTML, CSS, JavaScript thuần, là bài cuối kỳ môn Thiết kế web.</p>
+                    <p>Công nghệ: HTML, CSS, JavaScript</p>
+                    <p>Vai trò: làm cá nhân, có dùng AI hỗ trợ viết và rà soát code</p>
+                    <p><button data-id="3">Xem chi tiết</button> <a href="https://github.com/dthanh13022007-alt/portfolio" target="_blank">Mã nguồn</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Học vấn và hoạt động</h2>
+            <ol>
+                <li><strong>2025 – nay | Đại học Sư phạm Kỹ thuật Đà Nẵng:</strong> sinh viên CNTT, học các môn lập trình cơ bản.</li>
+                <li><strong>2026 | Môn Thiết kế web:</strong> làm bài tập HTML, CSS, JavaScript trên lớp.</li>
+                <li><strong>2026 | Môn Lập trình hướng đối tượng (Java):</strong> làm các bài thực hành quản lý sách thư viện.</li>
+                <li><strong>2026 | Làm quen Git và GitHub:</strong> đưa các bài tập và dự án lên GitHub.</li>
+            </ol>
+        </section>
+
+        <section id="lien-he">
+            <h2>Liên hệ</h2>
+            <p>Email: <a href="mailto:dthanh13022007@gmail.com">dthanh13022007@gmail.com</a></p>
+            <p>
+                Hồ sơ:
+                <a href="https://github.com/dthanh13022007-alt" target="_blank">GitHub</a> ·
+                <a href="https://www.linkedin.com/in/tranducthanh74/" target="_blank">LinkedIn</a>
+            </p>
+            <form id="form-lien-he" novalidate>
+                <label for="ten">Họ tên</label>
+                <input id="ten" type="text" placeholder="Nguyễn Văn A">
+                <span id="loi-ten"></span>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="ten@gmail.com">
+                <span id="loi-email"></span>
+
+                <label for="chu-de">Chủ đề</label>
+                <input id="chu-de" type="text" placeholder="Chủ đề cần trao đổi">
+                <span id="loi-chu-de"></span>
+
+                <label for="noi-dung">Nội dung</label>
+                <textarea id="noi-dung" rows="5" placeholder="Nhập nội dung (ít nhất 20 ký tự)"></textarea>
+                <span id="loi-noi-dung"></span>
+
+                <button class="btn">Gửi tin nhắn</button>
+                <p id="ket-qua-form"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <dialog id="hop-thoai">
+        <h3 id="tieu-de-hop"></h3>
+        <div id="noi-dung-hop"></div>
+        <button id="nut-dong">Đóng</button>
+    </dialog>
+
+    <footer>
+        <p>© <span id="nam"></span> Trần Đức Thành</p>
+        <p>
+            <a href="https://github.com/dthanh13022007-alt" target="_blank">GitHub</a> ·
+            <a href="https://www.linkedin.com/in/tranducthanh74/" target="_blank">LinkedIn</a>
+        </p>
+        <p>Nguồn: font chữ hệ thống (system-ui). Ảnh minh họa do mình tự vẽ bằng SVG.</p>
+        <button id="nut-ve-dau">Về đầu trang</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

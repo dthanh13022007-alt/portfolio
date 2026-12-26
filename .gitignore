@@ -1,0 +1,25 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Trình soạn thảo / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log và file tạm
+*.log
+*.tmp
+*.bak
+
+# Thông tin bí mật / môi trường
+.env
+.env.*
+*.pem
+*.key
+
+# Thư mục phụ thuộc (nếu sau này thêm)
+node_modules/
